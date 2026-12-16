@@ -15,6 +15,7 @@ Com o **Python** instalado no computador, abra o terminal na pasta do arquivo de
 
 ```bash
 python nome_do_arquivo.py
+
 Tecnologias e ferramentas
 Python
 Git & GitHu
