@@ -18,4 +18,4 @@ python nome_do_arquivo.py
 
 Tecnologias e ferramentas
 Python
-Git & GitHu
+Git & GitHub
